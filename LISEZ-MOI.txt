@@ -1,0 +1,32 @@
+Exercice d'entraînement — Module 1 (J3, crédit à la consommation)
+================================================================
+
+Activité 360Learning à placer APRÈS la capsule 5 et AVANT le QCM du module.
+
+  index.html               redirection (meta refresh + JS + bouton de secours)
+  j3_m1_exercice.html      l'exercice
+
+PARAMÉTRAGE 360LEARNING
+-----------------------
+Contrairement aux points d'étape, cette activité N'EST PAS un dépôt de fichier :
+l'exercice n'est pas noté, ne demande ni nom ni prénom, et ne produit aucun PDF.
+Il est entièrement rejouable — le bouton « Refaire l'exercice » réinitialise tout.
+C'est un galop d'essai avant le QCM, à laisser librement accessible.
+
+Contenu : 4 activités, 23 réponses, environ 18 minutes.
+  1. Vrai ou faux (7 affirmations)
+  2. Le périmètre — glisser-déposer (9 opérations)
+  3. Contrôle d'une publicité (7 items, dont 2 griefs infondés)
+  4. Quel régime, à quelle date ? (6 contrats à dater)
+
+Une fois les réponses vérifiées, elles sont figées et le bouton passe à
+« Atelier validé » : le stagiaire ne peut pas corriger après avoir lu la
+correction. Le rejeu complet reste possible et remet tout à zéro.
+
+Intégration — pointer l'iframe sur le DOSSIER, jamais sur le fichier :
+
+  <iframe src="https://<compte>.github.io/<depot>/j3_m1_exercice/"
+          width="100%" height="1000" frameborder="0"
+          allowfullscreen allow="fullscreen"></iframe>
+
+TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A
